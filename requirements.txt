@@ -1,0 +1,8 @@
+ultralytics==8.4.14
+tensorflow==2.15.1
+tf-keras==2.15.1
+onnx==1.16.1
+onnxruntime==1.18.1
+onnxslim==0.1.31
+onnx2tf==1.26.3
+protobuf==3.20.3
