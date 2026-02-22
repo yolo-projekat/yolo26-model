@@ -71,6 +71,7 @@ Klonaliranje repozitorijuma i kreiranje virtuelnog okruženja (strogo preporuče
 
 ```powershell
 python -m venv venv
+  Na Windows sistemu posle toga u powershell-u: Set-ExecutionPolicy -Scope Process -ExecutionPolicy Bypass
 .\venv\Scripts\activate
 pip install -r requirements.txt
 
