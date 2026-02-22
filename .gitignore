@@ -1,0 +1,40 @@
+# ==========================================
+# Python okruženje i keš
+# ==========================================
+venv/
+env/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# ==========================================
+# YOLO težine i generisani binarni fajlovi
+# ==========================================
+# Ignorišemo modele da ne bismo preopteretili Git istoriju
+*.pt
+*.onnx
+*.tflite
+*_saved_model/
+*_float32.tflite
+*_int8.tflite
+
+# ==========================================
+# Podaci za trening i logovi
+# ==========================================
+datasets/
+images/
+labels/
+runs/
+YOLO_Projekat/
+*.cache
+wandb/
+
+# ==========================================
+# IDE i sistemski fajlovi
+# ==========================================
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
