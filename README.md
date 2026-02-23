@@ -75,6 +75,7 @@ python -m venv venv
 .\venv\Scripts\activate
 pip install -r requirements.txt
 
+  Morate biti u venv enviroment-u da pokrenete ove skripte
 python 1_download_latest.py
 python 4_train_custom.py
 python 2_export_windows.py
