@@ -42,6 +42,14 @@ Ovaj repozitorijum deli proces kompilacije u nezavisne module kako bi se spreči
 
 ---
 
+## 🧠 O YOLO26 Arhitekturi (Model Context)
+
+Za jezgro računarske vizije ovog projekta odabrana je **YOLO26n (Nano)** arhitektura. Izbor ovog specifičnog modela temelji se na tri inženjerska zahteva:
+
+* **Single-Pass Ekstrakcija (You Only Look Once):** Za razliku od dvofaznih detektora, YOLO inferencija prolazi kroz matematički graf samo jednom. Ovo garantuje determinističko vreme izvršavanja i omogućava obradu P2P video strima u realnom vremenu (30+ FPS) na edge uređajima.
+* **Edge-First Dizajn (Nano scale):** Sa samo ~2.4 miliona parametara, `yolo26n` je savršeno balansiran za mobilne NPU/GPU čipove, sprečavajući termalno zagušenje (thermal throttling) uređaja tokom kontinualnog rada.
+* **NMS-Free (Non-Maximum Suppression):** Inovacija YOLO26 serije je potpuno uklanjanje NMS sloja. Model nativno izbacuje čiste, nepreklapajuće koordinate bounding box-ova. Ovo drastično pojednostavljuje klijentski kod, jer eliminiše potrebu za pisanjem sporih `O(N^2)` post-processing petlji u Kotlinu i C#.
+
 ## 🛠 Tehnološki Stack
 
 | Komponenta | Tehnologija | Uloga |
